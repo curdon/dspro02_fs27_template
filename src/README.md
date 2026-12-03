@@ -1,6 +1,6 @@
 # Reusable Python code
 
-The `dspro` package separates reusable code from notebook orchestration. Install from the repository root using `python -m pip install -e '.[dev]'`; see the [notebook guide](../code/README.md).
+The `dspro` package separates reusable code from notebook orchestration. Configure the environment from the repository root using `python3 setup_env/create_env.py`; see the [notebook guide](../code/README.md).
 
 | Module | Responsibility |
 |---|---|
@@ -13,4 +13,4 @@ The `dspro` package separates reusable code from notebook orchestration. Install
 
 Develop and explain experiments in `code/`. Extract logic here when it is reused, needs independent verification, or will be called from the deployed product. Add meaningful tests as project behaviour emerges. Adapt the numeric regression starter to your actual data types and task.
 
-Paths default to this checkout when installed in editable mode. Set `DSPRO_ROOT` to the data/artifact root when deploying an installed wheel. Configuration should refer to environment variables for credentials; never hard-code secrets. Deploy the preprocessing and model together with the feature schema and environment that produced them.
+The setup script adds this checkout's `src/` directory to the environment through a `.pth` file. Paths default to this checkout. Set `DSPRO_ROOT` to the data/artifact root when deploying elsewhere, and ensure the deployment environment can import `src/dspro/`. Configuration should refer to environment variables for credentials; never hard-code secrets. Deploy the preprocessing and model together with the feature schema and environment that produced them.

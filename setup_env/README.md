@@ -1,10 +1,10 @@
 # Development environment
 
-Use a dedicated virtual environment for each checkout. Python's built-in `venv` creates it; pip installs the project and dependencies, and ipykernel makes it available to notebooks. This works locally and on an Azure ML compute instance with Python 3.11 or later installed.
+Use a dedicated virtual environment for each checkout. Python's built-in `venv` creates it; pip installs the libraries from `requirements.txt`, and ipykernel makes it available to notebooks. This works locally and on an Azure ML compute instance with Python 3.11 or later installed.
 
 ## 1. Check Python and open the repository
 
-Clone the repository, then open a terminal in its root directory (the directory containing `pyproject.toml`, `code/`, `src/` and `setup_env/`). In Azure ML, use a terminal on your running compute instance and navigate to the cloned repository.
+Clone the repository, then open a terminal in its root directory (the directory containing `code/`, `src/` and `setup_env/`). In Azure ML, use a terminal on your running compute instance and navigate to the cloned repository.
 
 Check that Python 3.11 or later is available:
 
@@ -24,7 +24,7 @@ python3 setup_env/create_env.py
 
 On Windows, use `py -3.11 setup_env/create_env.py` (or a newer installed Python). The interpreter running this script determines the new environment's Python version; the script does not download Python. Package installation requires access to a package index.
 
-The script creates `.venv/`, installs `setup_env/requirements.txt`, checks dependency compatibility, and registers **Python (dspro)**. Select that kernel in your notebook editor. In Azure ML, run this in the compute instance terminal and select the kernel on the same instance. You do not need to launch another Jupyter server when using Azure ML Studio.
+The script creates `.venv/`, installs `setup_env/requirements.txt`, checks dependency compatibility, makes `src/` importable, and registers **Python (dspro)**. Select that kernel in your notebook editor. In Azure ML, run this in the compute instance terminal and select the kernel on the same instance. You do not need to launch another Jupyter server when using Azure ML Studio.
 
 ## 3. Activate the environment and open notebooks
 
@@ -99,25 +99,26 @@ Custom environment directories should be ignored by Git or placed outside the re
 | Python version is below 3.11 | Run the script with an installed Python 3.11 or later. For an existing environment with an older interpreter, choose a fresh environment directory. |
 | `No module named venv` or `ensurepip` fails | Install the venv support package matching your Python distribution, or ask the compute administrator to provide it. |
 | Installation fails downloading packages | Check package-index access and connectivity, then rerun the setup script. |
-| `No module named dspro` in a notebook | Select **Python (dspro)**, restart the kernel and rerun the verification cell. If needed, rerun setup to install the editable package. |
+| `No module named dspro` in a notebook | Select **Python (dspro)**, restart the kernel and rerun the verification cell. If needed, rerun setup to configure the source path. |
 | The kernel is missing | Refresh the notebook editor after setup and confirm you are using the compute instance on which setup ran. |
 | PowerShell blocks activation | Use Command Prompt activation or invoke `.venv\Scripts\python.exe` directly; activation is optional. |
 
 ## Where to maintain libraries
 
-Maintain application libraries in `[project].dependencies` in [`pyproject.toml`](../pyproject.toml), and notebook tooling in `[project.optional-dependencies].dev`. The requirements file delegates to that list through `-e .[dev]`. This installs both the libraries and your editable `dspro` package, without maintaining duplicate dependency lists.
+Maintain all data science and notebook libraries in [`requirements.txt`](requirements.txt). Add one package per line with an appropriate version constraint, then rerun the setup script.
+
+The setup script writes a small `dspro_source.pth` file inside the virtual environment's `site-packages` directory. It points to this checkout's `src/`, so notebooks can import `dspro` from any working directory and changes to Python files remain available during development. Restart the kernel after editing imported modules. Rerun setup if you move the checkout. Installing requirements alone installs third-party libraries; run the setup script to also configure source imports and the notebook kernel.
 
 The current version ranges allow compatible updates; they do not reproduce exact versions. Once a team has validated its environment, capture a platform-specific package snapshot from that environment, for example on Linux/Azure ML:
 
 ```bash
-python -m pip freeze --exclude-editable > setup_env/requirements-linux.lock.txt
+python -m pip freeze > setup_env/requirements-linux.lock.txt
 ```
 
-Commit and review that file. To replay it in a fresh activated environment, run these commands from the repository root:
+Commit and review that file. To replay it, first create the environment using the setup script, then activate it and run:
 
 ```bash
 python -m pip install -r setup_env/requirements-linux.lock.txt
-python -m pip install --no-deps -e '.[dev]'
 python -m pip check
 ```
 

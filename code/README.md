@@ -1,6 +1,6 @@
 # Notebook development
 
-Use notebooks for questions, experiments, plots and explanations. Move reusable loading, transformations, model definitions, evaluation and inference into the installable `dspro` package in [`src/`](../src/README.md). Notebooks should import functions rather than copy their implementations. The future application should import the same modules.
+Use notebooks for questions, experiments, plots and explanations. Move reusable loading, transformations, model definitions, evaluation and inference into the `dspro` package in [`src/`](../src/README.md). Notebooks should import functions rather than copy their implementations. The future application should import the same modules.
 
 ## Setup
 
@@ -13,7 +13,7 @@ source .venv/bin/activate
 python -m jupyterlab
 ```
 
-Select **Python (dspro)** as the notebook kernel. In Azure ML Studio, run the setup script in the compute instance terminal, then select that kernel; launching JupyterLab separately is optional. See the [environment guide](../setup_env/README.md) for dependency maintenance, alternate environments and version snapshots. The editable installation makes imports work from the repository root or `code/`, without changing `sys.path`. After editing Python modules, restart the kernel and run all cells (or use IPython autoreload during development).
+Select **Python (dspro)** as the notebook kernel. In Azure ML Studio, run the setup script in the compute instance terminal, then select that kernel; launching JupyterLab separately is optional. See the [environment guide](../setup_env/README.md) for dependency maintenance, alternate environments and version snapshots. The setup script configures the environment to import from `src/`, making imports work from the repository root or `code/`, without changing `sys.path`. After editing Python modules, restart the kernel and run all cells (or use IPython autoreload during development).
 
 ## Notebook sequence
 
@@ -32,7 +32,7 @@ Run in order for the first walkthrough. Each notebook loads its own inputs; note
 - Keep preparation inside a fitted pipeline to avoid learning transformations from validation or test data.
 - Store local source data in `data/raw/`, derived data in `data/processed/`, and generated models, metrics and figures in `artifacts/`. These directories are ignored except for their placeholders. Use versioned external storage or an experiment tracker for shared artifacts; record references and access instructions.
 - Before a review, restart the kernel and run all cells in order. Clear outputs before committing if they contain sensitive data or large generated content.
-- Record the data and split version, commit, parameters, seed, metrics, resource use and environment for a reproducible experiment. The dependency ranges in `pyproject.toml` are a starting point; commit a resolved lock file once the team chooses its environment tooling.
+- Record the data and split version, commit, parameters, seed, metrics, resource use and environment for a reproducible experiment. The dependency ranges in `setup_env/requirements.txt` are a starting point; record exact installed versions as described in the environment guide.
 - Link evidence from sprint reports. Add notebooks for meaningful new experiments; keep reusable logic in `src/dspro/`.
 
 ## Agile project setup

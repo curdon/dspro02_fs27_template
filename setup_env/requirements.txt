@@ -1,3 +1,11 @@
-# Run from the repository root. Libraries and version ranges are maintained
-# in pyproject.toml; [dev] also installs Jupyter and the notebook kernel.
--e .[dev]
+# Data science libraries
+pandas>=2.0,<3
+scikit-learn>=1.4,<2
+joblib>=1.3,<2
+matplotlib>=3.8,<4
+
+# Notebook development
+jupyterlab>=4,<5
+ipykernel>=6,<8
+nbformat>=5,<6
+nbclient>=0.10,<1

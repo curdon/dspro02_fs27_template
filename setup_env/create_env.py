@@ -44,12 +44,21 @@ def main() -> None:
         print(f"Creating environment with Python {sys.version.split()[0]}: {env_dir}", flush=True)
         venv.EnvBuilder(with_pip=True).create(env_dir)
 
-    # The editable path in requirements.txt is relative to cwd, not the file.
     subprocess.run(
         [str(python), "-m", "pip", "install", "-r", str(ROOT / "setup_env/requirements.txt")],
         cwd=ROOT, check=True,
     )
     subprocess.run([str(python), "-m", "pip", "check"], cwd=ROOT, check=True)
+    # Expose this checkout's src/ to this environment, including notebook kernels.
+    # A .pth file avoids per-notebook sys.path changes or packaging configuration.
+    subprocess.run(
+        [str(python), "-c",
+         "from pathlib import Path; import sys, sysconfig; "
+         "(Path(sysconfig.get_path('purelib')) / 'dspro_source.pth').write_text("
+         "sys.argv[1] + '\\n', encoding='utf-8')",
+         str(ROOT / "src")],
+        cwd=ROOT, check=True,
+    )
     if not args.no_kernel:
         subprocess.run(
             [str(python), "-m", "ipykernel", "install", "--user", "--name", args.kernel_name,

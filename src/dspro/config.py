@@ -3,8 +3,8 @@
 import os
 from pathlib import Path
 
-# Editable installation keeps __file__ inside this repository. Set DSPRO_ROOT
-# explicitly when installing a wheel or deploying outside the checkout.
+# The environment setup exposes src/ directly from this checkout. Set DSPRO_ROOT
+# explicitly when deploying with data or artifacts outside the checkout.
 PROJECT_ROOT = Path(os.environ.get("DSPRO_ROOT", Path(__file__).resolve().parents[2])).resolve()
 DATA_DIR = PROJECT_ROOT / "data"
 ARTIFACT_DIR = PROJECT_ROOT / "artifacts"
