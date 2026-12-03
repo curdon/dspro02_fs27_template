@@ -7,15 +7,13 @@ Use notebooks for questions, experiments, plots and explanations. Move reusable 
 From the repository root, with Python 3.11 or later:
 
 ```bash
-python3 -m venv .venv
+python3 setup_env/create_env.py
 source .venv/bin/activate
 # Windows PowerShell: .venv\Scripts\Activate.ps1
-python -m pip install -e '.[dev]'
-python -m ipykernel install --user --name dspro --display-name "Python (dspro)"
 python -m jupyterlab
 ```
 
-Select **Python (dspro)** as the notebook kernel. The editable installation makes imports work from the repository root or `code/`, without changing `sys.path`. After editing Python modules, restart the kernel and run all cells (or use IPython autoreload during development).
+Select **Python (dspro)** as the notebook kernel. In Azure ML Studio, run the setup script in the compute instance terminal, then select that kernel; launching JupyterLab separately is optional. See the [environment guide](../setup_env/README.md) for dependency maintenance, alternate environments and version snapshots. The editable installation makes imports work from the repository root or `code/`, without changing `sys.path`. After editing Python modules, restart the kernel and run all cells (or use IPython autoreload during development).
 
 ## Notebook sequence
 
