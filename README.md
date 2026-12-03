@@ -6,21 +6,21 @@
 
 ## Semester Schedule
 
-| Weeks | Phase | Focus | Submission deadline |
-|---|---|---|---|
-| 1–2 | Sprint 1 | Onboarding – Project identification, infrastructure, agile workflow, Git projects | Week 2 – 04.03.2027 |
-| 3–4 | Sprint 2 | Minimal Viable Product (MVP) | Week 4 – 18.03.2027 |
-| 5–6 | Sprint 3 | PoC Model | Week 6 – 01.04.2027 |
-| 7–8 | Sprint 4 | Improved PoC and Model Evaluation | Week 8 – 15.04.2027 |
-| 9–10 | Sprint 5 | MLOps | Week 10 – 29.04.2027 |
-| 11–12 | Sprint 6 | Deployment | Week 12 – 13.05.2027 |
-| 13–14 | Sprint 7 | Finalizing Project Delivery | Week 14 – 27.05.2027 |
+| Sprint | Focus | Submission deadline |
+|---|---|---|
+| Sprint 1 | Onboarding – Project identification, infrastructure, agile workflow, Git projects | 04.03.2027 |
+| Sprint 2 | Minimal Viable Product (MVP) | 18.03.2027 |
+| Sprint 3 | PoC Model | 01.04.2027 |
+| Sprint 4 | Improved PoC and Model Evaluation | 15.04.2027 |
+| Sprint 5 | MLOps | 29.04.2027 |
+| Sprint 6 | Deployment | 13.05.2027 |
+| Sprint 7 | Finalizing Project Delivery | 27.05.2027 |
 
-*All submissions are due on Thursday evening of the indicated semester week.*
+*All submissions are due on Thursday evening at the end of the indicated sprint, on the dates listed above.*
 
 ## Project Details
 
-> ⚠️ **Deliverable – Week 2 – 04.03.2027:** Complete the project details and invite your coaches to the repository and project board.
+> ⚠️ **Deliverable – Sprint 1 – 04.03.2027:** Complete the project details and invite your coaches to the repository and project board.
 
 ### Team Members
 
@@ -47,7 +47,7 @@
 
 # 1. Product Vision
 
-> ⚠️ **Deliverable – Week 2 – 04.03.2027:** Define the initial product vision. Revise it if new insights or stakeholder feedback require changes.
+> ⚠️ **Deliverable – Sprint 1 – 04.03.2027:** Define the initial product vision. Revise it if new insights or stakeholder feedback require changes.
 
 ## Problem Statement
 
@@ -73,7 +73,7 @@
 
 # 2. Product Backlog
 
-> ⚠️ **Deliverable – Week 2 – 04.03.2027:** Create and prioritize an initial backlog. Maintain it throughout the semester.
+> ⚠️ **Deliverable – Sprint 1 – 04.03.2027:** Create and prioritize an initial backlog. Maintain it throughout the semester.
 
 ## Project Management
 
@@ -91,13 +91,13 @@
 
 *At the beginning of each sprint, define a sprint goal and select backlog items. At the end, demonstrate the product increment, summarize results and decisions, and reflect on the development process. Link to the sprint board and supporting evidence. A well-designed experiment with a negative result can be a valuable sprint outcome. Do not rewrite previous sprint reports to reflect later developments.*
 
-*The following seven-sprint structure assumes two-week sprints. The following themes provide guidance; teams define their own specific sprint goals and backlog items.*
+*The following seven-sprint structure provides guiding themes; teams define their own specific sprint goals and backlog items.*
 
-## Sprint 1 – Onboarding (Weeks 1–2)
+## Sprint 1 – Onboarding
 
 *Focus: Identify the project, define the product vision and measurable goals, set up the cloud development environment and establish the agile workflow and GitHub Project board.*
 
-> ⚠️ **Deliverable – Week 2 – 04.03.2027:** Complete the sprint report and demonstrate the project setup, initial backlog and development environment.
+> ⚠️ **Deliverable – Sprint 1 – 04.03.2027:** Complete the sprint report and demonstrate the project setup, initial backlog and development environment.
 
 ### Sprint Goal and Planning
 
@@ -121,11 +121,11 @@
 
 *What worked well in the development process? What did not? Define one concrete improvement for the next sprint.*
 
-## Sprint 2 – Minimal Viable Product (MVP) (Weeks 3–4)
+## Sprint 2 – Minimal Viable Product (MVP)
 
 *Focus: Implement a minimal end-to-end prototype with a simple baseline or placeholder model. Demonstrate the core user workflow in the cloud development environment.*
 
-> ⚠️ **Deliverable – Week 4 – 18.03.2027:** Complete the sprint report and demonstrate the current product.
+> ⚠️ **Deliverable – Sprint 2 – 18.03.2027:** Complete the sprint report and demonstrate the current product.
 
 ### Sprint Goal and Planning
 
@@ -149,11 +149,11 @@
 
 *What worked well in the development process? What did not? Define one concrete improvement for the next sprint.*
 
-## Sprint 3 – PoC Model (Weeks 5–6)
+## Sprint 3 – PoC Model
 
 *Focus: Develop a proof-of-concept model and demonstrate its feasibility using representative data. Establish a baseline and initial evaluation strategy.*
 
-> ⚠️ **Deliverable – Week 6 – 01.04.2027:** Complete the sprint report and demonstrate the current product.
+> ⚠️ **Deliverable – Sprint 3 – 01.04.2027:** Complete the sprint report and demonstrate the current product.
 
 ### Sprint Goal and Planning
 
@@ -177,11 +177,11 @@
 
 *What worked well in the development process? What did not? Define one concrete improvement for the next sprint.*
 
-## Sprint 4 – Improved PoC and Model Evaluation (Weeks 7–8)
+## Sprint 4 – Improved PoC and Model Evaluation
 
 *Focus: Improve the proof of concept, compare models against the baseline and evaluate generalization. Justify model selection using evidence.*
 
-> ⚠️ **Deliverable – Week 8 – 15.04.2027:** Complete the sprint report and demonstrate the current product.
+> ⚠️ **Deliverable – Sprint 4 – 15.04.2027:** Complete the sprint report and demonstrate the current product.
 
 ### Sprint Goal and Planning
 
@@ -205,11 +205,11 @@
 
 *What worked well in the development process? What did not? Define one concrete improvement for the next sprint.*
 
-## Sprint 5 – MLOps (Weeks 9–10)
+## Sprint 5 – MLOps
 
 *Focus: Establish reproducible training, experiment tracking, model versioning and relevant automated tests or workflows.*
 
-> ⚠️ **Deliverable – Week 10 – 29.04.2027:** Complete the sprint report and demonstrate the current product.
+> ⚠️ **Deliverable – Sprint 5 – 29.04.2027:** Complete the sprint report and demonstrate the current product.
 
 ### Sprint Goal and Planning
 
@@ -233,11 +233,11 @@
 
 *What worked well in the development process? What did not? Define one concrete improvement for the next sprint.*
 
-## Sprint 6 – Deployment (Weeks 11–12)
+## Sprint 6 – Deployment
 
 *Focus: Deploy the application as a usable cloud service. Verify inference, accessibility, reliability and document the deployment workflow.*
 
-> ⚠️ **Deliverable – Week 12 – 13.05.2027:** Complete the sprint report and demonstrate the current product.
+> ⚠️ **Deliverable – Sprint 6 – 13.05.2027:** Complete the sprint report and demonstrate the current product.
 
 ### Sprint Goal and Planning
 
@@ -261,11 +261,11 @@
 
 *What worked well in the development process? What did not? Define one concrete improvement for the next sprint.*
 
-## Sprint 7 – Finalizing Project Delivery (Weeks 13–14)
+## Sprint 7 – Finalizing Project Delivery
 
 *Focus: Finalize the release, documentation and evaluation. Demonstrate the complete product and assess goal achievement and sustainability.*
 
-> ⚠️ **Deliverable – Week 14 – 27.05.2027:** Complete the sprint report and demonstrate the current product.
+> ⚠️ **Deliverable – Sprint 7 – 27.05.2027:** Complete the sprint report and demonstrate the current product.
 
 ### Sprint Goal and Planning
 
@@ -293,7 +293,7 @@
 
 # 4. System Architecture
 
-> ⚠️ **Deliverable – Week 4 – 18.03.2027:** Sketch the initial architecture and implement the initial MVP architecture. Update this section as the architecture evolves.
+> ⚠️ **Deliverable – Sprint 2 – 18.03.2027:** Sketch the initial architecture and implement the initial MVP architecture. Update this section as the architecture evolves.
 
 ## Architecture Overview
 
@@ -325,7 +325,7 @@
 
 # 5. Model Evaluation
 
-> ⚠️ **Deliverable – Week 8 – 15.04.2027:** Summarize the model evaluation and selection. Update this section as the model evolves.
+> ⚠️ **Deliverable – Sprint 4 – 15.04.2027:** Summarize the model evaluation and selection. Update this section as the model evolves.
 
 *Maintain a concise overview of the evidence supporting your current model choice. Detailed experiments belong in notebooks, scripts or an experiment tracking system.*
 
@@ -350,7 +350,7 @@
 
 # 6. Deployment
 
-> ⚠️ **Deliverable – Week 12 – 13.05.2027:** Deploy the application as a usable cloud service. Finalize and verify the release in Sprint 7. Earlier prototypes may run in the cloud development environment.
+> ⚠️ **Deliverable – Sprint 6 – 13.05.2027:** Deploy the application as a usable cloud service. Finalize and verify the release in Sprint 7. Earlier prototypes may run in the cloud development environment.
 
 ## Application
 
@@ -365,7 +365,7 @@
 
 ## MLOps and Deployment Workflow
 
-> ⚠️ **Deliverable – Week 10 – 29.04.2027:** Document the reproducible training workflow, experiment tracking, model versioning and relevant automation. Update with the deployment workflow in Sprint 6.
+> ⚠️ **Deliverable – Sprint 5 – 29.04.2027:** Document the reproducible training workflow, experiment tracking, model versioning and relevant automation. Update with the deployment workflow in Sprint 6.
 
 *Explain how changes to the repository are tested, packaged and deployed. Link to the relevant configuration, container definition and CI/CD workflow where applicable.*
 
@@ -377,7 +377,7 @@
 
 # 7. Final Evaluation and Sustainability
 
-> ⚠️ **Deliverable – Week 14 – 27.05.2027:** Evaluate the final product in the light of the project goals.
+> ⚠️ **Deliverable – Sprint 7 – 27.05.2027:** Evaluate the final product in the light of the project goals.
 
 ## Goal Achievement
 
@@ -399,6 +399,6 @@
 
 ## Sustainable Development Goals
 
-> ⚠️ **Deliverable – Week 14 – 27.05.2027:** Evaluate the contribution of your product to sustainability.
+> ⚠️ **Deliverable – Sprint 7 – 27.05.2027:** Evaluate the contribution of your product to sustainability.
 
 *Relate your product to at least one of the [United Nations Sustainable Development Goals](https://sdgs.un.org/goals). Explain how using the product could contribute to that goal, what evidence supports this claim and what remains uncertain. Consider the computational resources required by your solution. Distinguish potential impact from demonstrated impact.*
