@@ -25,6 +25,8 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
+data/*
+/infra/
 
 # PyInstaller
 #   Usually these files are written by a python script from a template
@@ -234,3 +236,15 @@ __marimo__/
 !/artifacts/metrics/.gitkeep
 /artifacts/figures/*
 !/artifacts/figures/.gitkeep
+
+# Terraform local configuration, state and plans (keep .terraform.lock.hcl)
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform.tfvars
+terraform.tfvars.json
+*.auto.tfvars
+*.auto.tfvars.json
+crash.log
+crash.*.log

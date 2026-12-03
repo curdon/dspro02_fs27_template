@@ -4,6 +4,8 @@
 
 **Development template:** See the [notebook workflow and setup](code/README.md) and [reusable Python modules](src/README.md). Develop experiments in `code/` and extract reusable logic into `src/dspro/`. Use the [agile template project](https://github.com/orgs/aimldspro2/projects/1) to create your team board, then add your team board link below.
 
+**Instructor setup:** Use the [Terraform team provisioning template](infra/terraform/README.md) to create empty team security groups, resource groups and access assignments before adding students.
+
 ## Semester Schedule
 
 | Sprint | Focus | Submission deadline |
