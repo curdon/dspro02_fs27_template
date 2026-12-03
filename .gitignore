@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local datasets, generated artifacts and OS metadata
+.DS_Store
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/artifacts/models/*
+!/artifacts/models/.gitkeep
+/artifacts/metrics/*
+!/artifacts/metrics/.gitkeep
+/artifacts/figures/*
+!/artifacts/figures/.gitkeep
