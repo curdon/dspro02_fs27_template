@@ -38,7 +38,7 @@
 
 ---
 
-## 1. Product Vision
+## Product Vision
 
 > ⚠️ **Deliverable – Sprint 1 – 04.03.2027:** Define the initial product vision. Revise it if new insights or stakeholder feedback require changes.
 
