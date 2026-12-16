@@ -192,7 +192,7 @@
 
 ---
 
-# 4. System Architecture
+# System Architecture
 
 > ⚠️ **Deliverable – 13.06.2027:** Sketch the  architecture
 
@@ -224,7 +224,7 @@
 
 ---
 
-# 5. Model Evaluation
+# Model Evaluation
 
 > ⚠️ **Deliverable – 13.06.2027:** Summarize the model evaluation and selection. Update this section as the model evolves.
 
@@ -249,7 +249,7 @@
 
 ---
 
-# 6. Deployment
+# Deployment
 
 > ⚠️ **Deliverable – 13.06.2027:** Deploy the application as a usable cloud service. Finalize and verify the release in Sprint 7. Earlier prototypes may run in the cloud development environment.
 
@@ -276,7 +276,7 @@
 
 ---
 
-# 7. Final Evaluation and Sustainability
+# Final Evaluation and Sustainability
 
 > ⚠️ **Deliverable – 13.06.2027:** Evaluate the final product in the light of the project goals.
 
