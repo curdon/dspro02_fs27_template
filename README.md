@@ -36,15 +36,6 @@
 
 ### Project Name
 
-### Project Links
-
-| Resource | Link |
-|---|---|
-| Deployed application | |
-| Project board / product backlog | |
-| Experiment tracking | |
-| Releases | |
-
 ---
 
 # 1. Product Vision
@@ -67,10 +58,6 @@
 |---|---|---|
 | | | |
 
-## Minimum Viable Product (MVP)
-
-*Describe the smallest useful version of your product. What must a user be able to do? Which functionality is explicitly out of scope?*
-
 ---
 
 # 2. Product Backlog
@@ -79,7 +66,7 @@
 
 ## Project Management
 
-*Link to your project board. Briefly describe your sprint cadence, responsibilities and workflow. Maintain tasks, user stories, research experiments, acceptance criteria and priorities on the board, not in this README.*
+*Link to your project board. Briefly describe your sprint cadence and workflow. Maintain tasks, user stories, research experiments, acceptance criteria and priorities on the board, not in this README.*
 
 - Project board: [Add link]
 
@@ -91,7 +78,7 @@
 
 # 3. Sprint Reports
 
-*At the beginning of each sprint, define a sprint goal and select backlog items. At the end, demonstrate the product increment, summarize results and decisions, and reflect on the development process. Link to the sprint board and supporting evidence. A well-designed experiment with a negative result can be a valuable sprint outcome. Do not rewrite previous sprint reports to reflect later developments.*
+*At the beginning of each sprint, define a sprint goal and select backlog items. At the end, demonstrate the product increment, summarize results and decisions and reflect on the development process. Link to the sprint board and supporting evidence. A well-designed experiment with a negative result can be a valuable sprint outcome. Do not rewrite previous sprint reports to reflect later developments.*
 
 *The following seven-sprint structure provides guiding themes; teams define their own specific sprint goals and backlog items.*
 
