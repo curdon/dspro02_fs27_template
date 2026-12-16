@@ -30,27 +30,27 @@
 |---|---|
 | Student 1 | |
 | Student 2 | |
-| Student 3 | |
 
 *Responsibilities may change throughout the semester. All team members should understand the overall solution.*
 
 ### Project Name
+*Define a project name*
 
 ---
 
-# 1. Product Vision
+## 1. Product Vision
 
 > ⚠️ **Deliverable – Sprint 1 – 04.03.2027:** Define the initial product vision. Revise it if new insights or stakeholder feedback require changes.
 
-## Problem Statement
+### Problem Statement
 
 *Describe the problem in two sentences and explain why it is relevant.*
 
-## Target Users
+### Target Users
 
 *Who will use the product? In which situation? What decision or task will it support?*
 
-## Goals
+### Goals
 
 *Define 2–4 measurable goals. Consider both model performance and product usefulness. Define how success will be measured.*
 
@@ -58,57 +58,17 @@
 |---|---|---|
 | | | |
 
----
-
-# 2. Product Backlog
-
-> ⚠️ **Deliverable – Sprint 1 – 04.03.2027:** Create and prioritize an initial backlog. Maintain it throughout the semester.
-
-## Project Management
-
-*Link to your project board. Briefly describe your sprint cadence and workflow. Maintain tasks, user stories, research experiments, acceptance criteria and priorities on the board, not in this README.*
+### Project Management
 
 - Project board: [Add link]
 
-## Definition of Done
+*Create and prioritize an initial backlog. Maintain it throughout the semester.*
+
+#### Definition of Done
 
 *Define the common quality requirements for completed work. For example: acceptance criteria met, code reviewed, relevant tests passed, results documented and, where applicable, functionality integrated into the deployed application.*
 
 ---
-
-# 3. Sprint Reports
-
-*At the beginning of each sprint, define a sprint goal and select backlog items. At the end, demonstrate the product increment, summarize results and decisions and reflect on the development process. Link to the sprint board and supporting evidence. A well-designed experiment with a negative result can be a valuable sprint outcome. Do not rewrite previous sprint reports to reflect later developments.*
-
-*The following seven-sprint structure provides guiding themes; teams define their own specific sprint goals and backlog items.*
-
-## Sprint 1 – Onboarding
-
-*Focus: Identify the project, define the product vision and measurable goals, set up the cloud development environment and establish the agile workflow and GitHub Project board.*
-
-> ⚠️ **Deliverable – Sprint 1 – 04.03.2027:** Complete the sprint report and demonstrate the project setup, initial backlog and development environment.
-
-### Sprint Goal and Planning
-
-*What is the intended outcome of this sprint and why is it a priority? Link to the selected backlog items.*
-
-- Sprint board: [Add link]
-
-### Sprint Results
-
-*Summarize the project identification, infrastructure setup and agile workflow. Compare the outcome with the sprint goal and link to supporting evidence.*
-
-### Product Increment
-
-*Link to the initial repository, project board and development environment. Describe what is ready for MVP development; a functioning product is not yet required.*
-
-### Sprint Review
-
-*What feedback did you receive from coaches or users? What decisions were made? How does this affect the product backlog?*
-
-### Sprint Retrospective
-
-*What worked well in the development process? What did not? Define one concrete improvement for the next sprint.*
 
 ## Sprint 2 – Minimal Viable Product (MVP)
 
@@ -120,23 +80,16 @@
 
 *What is the intended outcome of this sprint and why is it a priority? Link to the selected backlog items.*
 
-- Sprint board: [Add link]
-
-### Sprint Results
-
-*What was achieved? Summarize the most important functionality, experiments and findings. Compare the outcome with the sprint goal. Link to relevant issues, pull/merge requests, experiments or notebooks.*
-
-### Product Increment
-
-*What has changed in the product? Link to the deployed version, release or demonstration. If no new functionality was deployed, explain why and describe the validated learning or other outcome.*
-
 ### Sprint Review
 
+*What was achieved? Summarize the most important functionality, experiments and findings. Compare the outcome with the sprint goal. Link to relevant issues, pull/merge requests, experiments or notebooks.*
 *What feedback did you receive from coaches or users? What decisions were made? How does this affect the product backlog?*
 
 ### Sprint Retrospective
 
 *What worked well in the development process? What did not? Define one concrete improvement for the next sprint.*
+
+---
 
 ## Sprint 3 – PoC Model
 
@@ -148,23 +101,16 @@
 
 *What is the intended outcome of this sprint and why is it a priority? Link to the selected backlog items.*
 
-- Sprint board: [Add link]
-
-### Sprint Results
-
-*What was achieved? Summarize the most important functionality, experiments and findings. Compare the outcome with the sprint goal. Link to relevant issues, pull/merge requests, experiments or notebooks.*
-
-### Product Increment
-
-*What has changed in the product? Link to the deployed version, release or demonstration. If no new functionality was deployed, explain why and describe the validated learning or other outcome.*
-
 ### Sprint Review
 
+*What was achieved? Summarize the most important functionality, experiments and findings. Compare the outcome with the sprint goal. Link to relevant issues, pull/merge requests, experiments or notebooks.*
 *What feedback did you receive from coaches or users? What decisions were made? How does this affect the product backlog?*
 
 ### Sprint Retrospective
 
 *What worked well in the development process? What did not? Define one concrete improvement for the next sprint.*
+
+---
 
 ## Sprint 4 – Improved PoC and Model Evaluation
 
@@ -176,23 +122,16 @@
 
 *What is the intended outcome of this sprint and why is it a priority? Link to the selected backlog items.*
 
-- Sprint board: [Add link]
-
-### Sprint Results
-
-*What was achieved? Summarize the most important functionality, experiments and findings. Compare the outcome with the sprint goal. Link to relevant issues, pull/merge requests, experiments or notebooks.*
-
-### Product Increment
-
-*What has changed in the product? Link to the deployed version, release or demonstration. If no new functionality was deployed, explain why and describe the validated learning or other outcome.*
-
 ### Sprint Review
 
+*What was achieved? Summarize the most important functionality, experiments and findings. Compare the outcome with the sprint goal. Link to relevant issues, pull/merge requests, experiments or notebooks.*
 *What feedback did you receive from coaches or users? What decisions were made? How does this affect the product backlog?*
 
 ### Sprint Retrospective
 
 *What worked well in the development process? What did not? Define one concrete improvement for the next sprint.*
+
+---
 
 ## Sprint 5 – MLOps
 
@@ -204,23 +143,16 @@
 
 *What is the intended outcome of this sprint and why is it a priority? Link to the selected backlog items.*
 
-- Sprint board: [Add link]
-
-### Sprint Results
-
-*What was achieved? Summarize the most important functionality, experiments and findings. Compare the outcome with the sprint goal. Link to relevant issues, pull/merge requests, experiments or notebooks.*
-
-### Product Increment
-
-*What has changed in the product? Link to the deployed version, release or demonstration. If no new functionality was deployed, explain why and describe the validated learning or other outcome.*
-
 ### Sprint Review
 
+*What was achieved? Summarize the most important functionality, experiments and findings. Compare the outcome with the sprint goal. Link to relevant issues, pull/merge requests, experiments or notebooks.*
 *What feedback did you receive from coaches or users? What decisions were made? How does this affect the product backlog?*
 
 ### Sprint Retrospective
 
 *What worked well in the development process? What did not? Define one concrete improvement for the next sprint.*
+
+---
 
 ## Sprint 6 – Deployment
 
@@ -232,23 +164,16 @@
 
 *What is the intended outcome of this sprint and why is it a priority? Link to the selected backlog items.*
 
-- Sprint board: [Add link]
-
-### Sprint Results
-
-*What was achieved? Summarize the most important functionality, experiments and findings. Compare the outcome with the sprint goal. Link to relevant issues, pull/merge requests, experiments or notebooks.*
-
-### Product Increment
-
-*What has changed in the product? Link to the deployed version, release or demonstration. If no new functionality was deployed, explain why and describe the validated learning or other outcome.*
-
 ### Sprint Review
 
+*What was achieved? Summarize the most important functionality, experiments and findings. Compare the outcome with the sprint goal. Link to relevant issues, pull/merge requests, experiments or notebooks.*
 *What feedback did you receive from coaches or users? What decisions were made? How does this affect the product backlog?*
 
 ### Sprint Retrospective
 
 *What worked well in the development process? What did not? Define one concrete improvement for the next sprint.*
+
+---
 
 ## Sprint 7 – Finalizing Project Delivery
 
@@ -260,18 +185,9 @@
 
 *What is the intended outcome of this sprint and why is it a priority? Link to the selected backlog items.*
 
-- Sprint board: [Add link]
-
-### Sprint Results
-
-*What was achieved? Summarize the most important functionality, experiments and findings. Compare the outcome with the sprint goal. Link to relevant issues, pull/merge requests, experiments or notebooks.*
-
-### Product Increment
-
-*What has changed in the product? Link to the deployed version, release or demonstration. If no new functionality was deployed, explain why and describe the validated learning or other outcome.*
-
 ### Sprint Review
 
+*What was achieved? Summarize the most important functionality, experiments and findings. Compare the outcome with the sprint goal. Link to relevant issues, pull/merge requests, experiments or notebooks.*
 *What feedback did you receive from coaches or users? What decisions were made? How does this affect the product backlog?*
 
 ### Sprint Retrospective
@@ -282,7 +198,7 @@
 
 # 4. System Architecture
 
-> ⚠️ **Deliverable – Sprint 2 – 18.03.2027:** Sketch the initial architecture and implement the initial MVP architecture. Update this section as the architecture evolves.
+> ⚠️ **Deliverable – 13.06.2027:** Sketch the  architecture
 
 ## Architecture Overview
 
@@ -314,7 +230,7 @@
 
 # 5. Model Evaluation
 
-> ⚠️ **Deliverable – Sprint 4 – 15.04.2027:** Summarize the model evaluation and selection. Update this section as the model evolves.
+> ⚠️ **Deliverable – 13.06.2027:** Summarize the model evaluation and selection. Update this section as the model evolves.
 
 *Maintain a concise overview of the evidence supporting your current model choice. Detailed experiments belong in notebooks, scripts or an experiment tracking system.*
 
@@ -339,7 +255,7 @@
 
 # 6. Deployment
 
-> ⚠️ **Deliverable – Sprint 6 – 13.05.2027:** Deploy the application as a usable cloud service. Finalize and verify the release in Sprint 7. Earlier prototypes may run in the cloud development environment.
+> ⚠️ **Deliverable – 13.06.2027:** Deploy the application as a usable cloud service. Finalize and verify the release in Sprint 7. Earlier prototypes may run in the cloud development environment.
 
 ## Application
 
@@ -354,7 +270,7 @@
 
 ## MLOps and Deployment Workflow
 
-> ⚠️ **Deliverable – Sprint 5 – 29.04.2027:** Document the reproducible training workflow, experiment tracking, model versioning and relevant automation. Update with the deployment workflow in Sprint 6.
+> ⚠️ **Deliverable – 13.06.2027:** Document the reproducible training workflow, experiment tracking, model versioning and relevant automation. Update with the deployment workflow in Sprint 6.
 
 *Explain how changes to the repository are tested, packaged and deployed. Link to the relevant configuration, container definition and CI/CD workflow where applicable.*
 
@@ -366,7 +282,7 @@
 
 # 7. Final Evaluation and Sustainability
 
-> ⚠️ **Deliverable – Sprint 7 – 27.05.2027:** Evaluate the final product in the light of the project goals.
+> ⚠️ **Deliverable – 13.06.2027:** Evaluate the final product in the light of the project goals.
 
 ## Goal Achievement
 
@@ -388,6 +304,6 @@
 
 ## Sustainable Development Goals
 
-> ⚠️ **Deliverable – Sprint 7 – 27.05.2027:** Evaluate the contribution of your product to sustainability.
+> ⚠️ **Deliverable – 13.06.2027:** Evaluate the contribution of your product to sustainability.
 
 *Relate your product to at least one of the [United Nations Sustainable Development Goals](https://sdgs.un.org/goals). Explain how using the product could contribute to that goal, what evidence supports this claim and what remains uncertain. Consider the computational resources required by your solution. Distinguish potential impact from demonstrated impact.*
